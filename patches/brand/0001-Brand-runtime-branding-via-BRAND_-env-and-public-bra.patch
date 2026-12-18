@@ -1,4 +1,4 @@
-From f6588f87067d32a289049eb367c6cacd06314732 Mon Sep 17 00:00:00 2001
+From df24f4ea73ff20334ef656b4df8200fa761f5950 Mon Sep 17 00:00:00 2001
 From: build <build@localhost>
 Date: Thu, 29 Oct 2026 17:21:30 +0100
 Subject: [PATCH 1/8] Brand: runtime branding via BRAND_* env and public/brand
@@ -398,7 +398,7 @@ index dd0ee3fd..dcb79251 100644
 +  <a href="<%= Docuseal::PRODUCT_URL %><%= local_assigns[:link_path] %>" class="underline">DocuSeal</a> - <%= t('open_source_documents_software') %>
  </div>
 diff --git a/app/views/shared/_settings_nav.html.erb b/app/views/shared/_settings_nav.html.erb
-index 75345650..4bd82656 100644
+index 56863a4a..46d5b22f 100644
 --- a/app/views/shared/_settings_nav.html.erb
 +++ b/app/views/shared/_settings_nav.html.erb
 @@ -135,7 +135,7 @@

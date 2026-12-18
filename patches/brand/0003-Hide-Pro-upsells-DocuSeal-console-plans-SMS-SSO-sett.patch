@@ -1,4 +1,4 @@
-From 95a3d35a6c144a8b48de456fbf754b2519e5d365 Mon Sep 17 00:00:00 2001
+From 08c7fcee1a47e781f43c649dec50ee9610159cf4 Mon Sep 17 00:00:00 2001
 From: build <build@localhost>
 Date: Thu, 29 Oct 2026 17:22:47 +0100
 Subject: [PATCH 3/8] Hide Pro upsells, DocuSeal console/plans/SMS/SSO settings
@@ -25,7 +25,7 @@ turbo_native_app? checks), which made this patch conflict on updates.
  create mode 100644 public/brand-base/hide-upsells.css
 
 diff --git a/app/javascript/template_builder/conditions_modal.vue b/app/javascript/template_builder/conditions_modal.vue
-index 4e29c8de..e1d0e70b 100644
+index 1b027ca5..42e4494e 100644
 --- a/app/javascript/template_builder/conditions_modal.vue
 +++ b/app/javascript/template_builder/conditions_modal.vue
 @@ -26,11 +26,7 @@
@@ -127,7 +127,7 @@ index 52fb73ae..d989515f 100644
 +<link rel="stylesheet" href="/brand-base/hide-upsells.css?v=<%= Brand::BASE_CSS_VERSION %>">
  <link rel="stylesheet" href="<%= Brand.asset('brand.css') %>">
 diff --git a/config/locales/i18n.yml b/config/locales/i18n.yml
-index 2a67c5fe..30a5cba3 100644
+index 94e57fca..0b871d13 100644
 --- a/config/locales/i18n.yml
 +++ b/config/locales/i18n.yml
 @@ -289,7 +289,7 @@ en: &en
@@ -139,7 +139,7 @@ index 2a67c5fe..30a5cba3 100644
    use_your_own_certificates_to_sign_and_verify_pdf_files: Use your own certificates to sign and verify PDF files.
    upload_certificate: Upload Certificate
    name: Name
-@@ -1008,7 +1008,7 @@ en: &en
+@@ -1009,7 +1009,7 @@ en: &en
    mcp_token_has_been_removed: MCP token has been removed.
    enable_mcp_server: Enable MCP server
    all_existing_mcp_connections_will_be_stopped_immediately_when_this_setting_is_disabled: All existing MCP connections will be stopped immediately when this setting is disabled.
@@ -148,7 +148,7 @@ index 2a67c5fe..30a5cba3 100644
    add_the_following_to_your_mcp_client_configuration: Add the following to your MCP client configuration
    works_with_claude_desktop_cursor_windsurf_vs_code_and_any_mcp_compatible_client: Works with Claude Desktop, Cursor, Windsurf, VS Code, and any MCP-compatible client.
    your_email_address_has_been_changed: Your email address has been changed
-@@ -6115,7 +6115,7 @@ de: &de
+@@ -6130,7 +6130,7 @@ de: &de
    save: Speichern
    saving: Wird gespeichert
    changes_have_been_saved: Änderungen wurden gespeichert.
@@ -157,7 +157,7 @@ index 2a67c5fe..30a5cba3 100644
    use_your_own_certificates_to_sign_and_verify_pdf_files: Verwenden Sie Ihre eigenen Zertifikate, um PDF-Dateien zu signieren und zu verifizieren.
    upload_certificate: Zertifikat hochladen
    name: Name
-@@ -6838,7 +6838,7 @@ de: &de
+@@ -6854,7 +6854,7 @@ de: &de
    mcp_token_has_been_removed: Das MCP-Token wurde entfernt.
    enable_mcp_server: MCP-Server aktivieren
    all_existing_mcp_connections_will_be_stopped_immediately_when_this_setting_is_disabled: Alle bestehenden MCP-Verbindungen werden sofort gestoppt, wenn diese Einstellung deaktiviert wird.

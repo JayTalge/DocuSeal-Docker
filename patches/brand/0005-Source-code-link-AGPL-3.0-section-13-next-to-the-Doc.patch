@@ -1,4 +1,4 @@
-From 617a8396032c2d52ff3bed2d27ddf1de7d4ef068 Mon Sep 17 00:00:00 2001
+From f89aa61a709d0481132516d52df19d82549c6edb Mon Sep 17 00:00:00 2001
 From: build <build@localhost>
 Date: Thu, 29 Oct 2026 17:23:22 +0100
 Subject: [PATCH 5/8] Source code link (AGPL-3.0 section 13) next to the
@@ -32,10 +32,10 @@ index d44f9d2e..d54abf7e 100644
    </div>
  </template>
 diff --git a/app/javascript/submission_form/i18n.js b/app/javascript/submission_form/i18n.js
-index e349e56c..73421b6a 100644
+index 13ad4765..efb93107 100644
 --- a/app/javascript/submission_form/i18n.js
 +++ b/app/javascript/submission_form/i18n.js
-@@ -89,6 +89,7 @@ const en = {
+@@ -90,6 +90,7 @@ const en = {
    powered_by: 'Powered by',
    please_check_the_box_to_continue: 'Please check the box to continue.',
    open_source_documents_software: 'open source documents software',
@@ -43,7 +43,7 @@ index e349e56c..73421b6a 100644
    verified_phone_number: 'Verify Phone Number',
    country_code: 'Country code',
    use_international_format: 'Use international format: +1xxx',
-@@ -449,6 +450,7 @@ const de = {
+@@ -453,6 +454,7 @@ const de = {
    powered_by: 'Bereitgestellt von',
    please_check_the_box_to_continue: 'Bitte aktivieren Sie das Kontrollkästchen, um fortzufahren.',
    open_source_documents_software: 'Open-Source-Dokumentensoftware',
@@ -62,10 +62,10 @@ index dcb79251..394169f3 100644
 +  · <a href="<%= Brand.source_url %>" class="underline" target="_blank" rel="noopener"><%= t('source_code', default: 'Source code') %></a>
  </div>
 diff --git a/config/locales/i18n.yml b/config/locales/i18n.yml
-index 30a5cba3..330eee25 100644
+index 0b871d13..f072d802 100644
 --- a/config/locales/i18n.yml
 +++ b/config/locales/i18n.yml
-@@ -732,6 +732,7 @@ en: &en
+@@ -733,6 +733,7 @@ en: &en
    upload_list: Upload List
    creating: Creating
    open_source_documents_software: open source documents software
@@ -73,7 +73,7 @@ index 30a5cba3..330eee25 100644
    copy_link: Copy Link
    opened: Opened
    sent: Sent
-@@ -6565,6 +6566,7 @@ de: &de
+@@ -6581,6 +6582,7 @@ de: &de
    upload_list: Liste hochladen
    creating: Erstellen
    open_source_documents_software: Open-Source-Dokumentensoftware
@@ -82,7 +82,7 @@ index 30a5cba3..330eee25 100644
    opened: Geöffnet
    sent: Gesendet
 diff --git a/config/routes.rb b/config/routes.rb
-index 70d51f6c..29374fb4 100644
+index 046e414d..7a759c91 100644
 --- a/config/routes.rb
 +++ b/config/routes.rb
 @@ -12,6 +12,8 @@ Rails.application.routes.draw do
